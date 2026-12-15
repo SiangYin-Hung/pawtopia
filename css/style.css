@@ -206,3 +206,45 @@ button:disabled { cursor:default; opacity:.75; }
 .ending-card .ending-reflection { font-weight:650; margin-bottom:.6rem; }
 .ending-card h2 { margin:.6rem 0; }
 .ending-card p { margin-bottom:.8rem; }
+
+/* A single illustrated guide; actual text remains readable and accessible. */
+#scene:has(.dog-guide) { padding:4.7rem 2vw 1rem; background:url("../assets/town-painted.jpg") center / cover fixed; }
+.dog-guide { align-self:start; width:min(100%,1500px); margin:auto; padding:1.2rem 2rem; border:5px double #987347; border-radius:1.7rem; background:radial-gradient(ellipse at top,#fff9e9,#f4e2bf); box-shadow:0 .8rem 3rem #382b2166; }
+.guide-heading { text-align:center; }
+.guide-eyebrow { color:#526248; font-size:.85rem; letter-spacing:.12em; }
+.guide-heading h1 { color:#3b5432; font-family:Georgia,"Songti TC",serif; font-size:clamp(1.5rem,2.8vw,2.8rem); margin:.35rem 0; }
+.guide-heading p { margin:.25rem auto; max-width:65rem; font-size:clamp(.85rem,1.1vw,1.05rem); line-height:1.6; }
+.guide-groups { display:grid; grid-template-columns:1fr 1fr; column-gap:1.5rem; margin:.8rem 0; }
+.guide-group { min-width:0; border-top:1px solid #af8758; padding:.4rem 0; }
+.guide-group h2 { color:#62442e; margin:0; font-family:Georgia,"Songti TC",serif; font-size:1.2rem; }
+.guide-dogs { display:grid; grid-template-columns:repeat(var(--dog-count),minmax(0,1fr)); gap:.4rem; }
+.guide-dog { display:flex; flex-direction:column; align-items:center; justify-content:start; min-width:0; padding:.2rem; background:transparent; color:var(--ink); border:1px solid transparent; border-radius:.8rem; box-shadow:none; font-size:.95rem; line-height:1.35; }
+.guide-dog:hover,.guide-dog:focus-visible { background:#e7c67b40; border-color:#8b6b37; transform:translateY(-2px); }
+.guide-portrait { display:block; width:min(100%,105px); aspect-ratio:1; background-image:url("../assets/dog-guide-portraits.png"); background-size:600% 400%; background-repeat:no-repeat; }
+.guide-dog strong { font-size:1.05rem; }
+.guide-strength { padding:0 .5rem; margin:.1rem 0 .25rem; background:#edcc7d70; border-radius:50%; font-weight:600; font-size:.85rem; }
+.guide-personality { font-size:.8rem; max-width:9em; font-weight:400; }
+.guide-footer { border-top:1px solid #af8758; padding-top:.7rem; display:flex; align-items:center; gap:1rem; justify-content:space-between; }
+.guide-footer strong { font-size:1.15rem; color:#604527; }
+.guide-footer p { font-size:.85rem; margin:.3rem 0; }
+.guide-footer .actions { flex-shrink:0; }
+@media(min-width:1000px) and (min-height:850px) { .guide-portrait { width:min(100%,130px); } .guide-group { padding:.6rem 0; } }
+@media(max-width:760px) { #scene:has(.dog-guide) { padding:5rem .5rem 1rem; } .dog-guide { padding:1rem .7rem; } .guide-groups { grid-template-columns:1fr; } .guide-footer { flex-direction:column; align-items:stretch; } .guide-portrait { width:min(100%,100px); } .guide-dog { padding:.1rem; } .guide-dogs { gap:.15rem; } .guide-personality { font-size:.75rem; } }
+@media(min-width:761px) and (max-height:850px) {
+  #scene:has(.dog-guide) { padding:3.5rem 1.5vw .5rem; }
+  .dog-guide { padding:.65rem 1.4rem; }
+  .guide-heading h1 { font-size:1.7rem; margin:.15rem 0; }
+  .guide-heading p { font-size:.8rem; line-height:1.35; margin:.15rem 0; }
+  .guide-eyebrow { font-size:.72rem; }
+  .guide-groups { margin:.45rem 0; }
+  .guide-group { padding:.15rem 0; }
+  .guide-group h2 { font-size:1rem; }
+  .guide-portrait { width:clamp(38px,6.5svh,55px); }
+  .guide-dog strong { font-size:.9rem; }
+  .guide-strength { font-size:.75rem; margin:0 0 .1rem; }
+  .guide-personality { font-size:.72rem; max-width:11em; }
+  .guide-footer { padding-top:.4rem; gap:.5rem; }
+  .guide-footer strong { font-size:1rem; }
+  .guide-footer p { font-size:.75rem; max-width:40rem; }
+  .guide-footer button { font-size:.85rem; padding:.45rem .6rem; }
+}
